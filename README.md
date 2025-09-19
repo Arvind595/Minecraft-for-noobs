@@ -29,17 +29,15 @@ A clear, copy-friendly GitHub **README** that walks a Windows user through  down
 ## Before you start (prereqs)
 
 * **Windows**: Windows 10 or Windows 11 is recommended.
-* **Account**: You will need a **Microsoft account**.
-* **Internet**: Required for download & multiplayer.
+* **Account**: You will need a **TLauncher Account** (Optional) (Gives skins ingame)
+* **Internet**: Required for download & multiplayer session.
 * **Hardware**: Minimum 4 GB RAM, better with 8 GB+. A modern GPU recommended.
-
-![Windows logo screenshot](https://raw.githubusercontent.com/github/explore/main/topics/windows/windows.png)
 
 ---
 
-## Buy / confirm you own Minecraft
+## Get TLauncher
 
-Visit the [official Minecraft store](https://www.minecraft.net/en-us/store) and purchase **Minecraft: Java & Bedrock Edition for PC**.
+Visit the [official Website](https://tlauncher.org/) and Download **Minecraft: Java & Bedrock Edition for PC**.
 
 ![Minecraft store screenshot](https://www.minecraft.net/content/dam/games/minecraft/key-art/minecraft-hero-image.jpg)
 
